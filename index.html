@@ -15,7 +15,7 @@ button{display:block;width:100%;min-height:54px;font:600 18px system-ui,sans-ser
   let datos;
   async function abrir(clave) {
     clave = clave.trim().toLowerCase().replace(/[^a-z0-9]/g, '');
-    const r = await fetch('datos.json?v=my1xl879'); if (!r.ok) throw new Error('red');
+    const r = await fetch('datos.json?v=my31ktmq'); if (!r.ok) throw new Error('red');
     const j = await r.json();
     const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(clave), 'PBKDF2', false, ['deriveKey']);
     const a = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: b64(j.sal), iterations: j.vueltas }, k, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
